@@ -1,0 +1,30 @@
+CHECKLIST DEPLOYMENT CLOUDVAULT
+
+SUPABASE
+[ ] Buat project Supabase
+[ ] Jalankan supabase/schema.sql
+[ ] Pastikan 5 bucket ada di Storage
+[ ] Salin Project URL
+[ ] Salin Publishable key
+
+GITHUB
+[ ] Buat repository cloudvault-academic-storage
+[ ] Upload isi folder project ke root repository
+[ ] Pastikan package.json berada di root
+[ ] Jangan upload .env.local
+
+VERCEL
+[ ] Import repository di vercel.com/new
+[ ] Framework terdeteksi Next.js
+[ ] Tambahkan NEXT_PUBLIC_SUPABASE_URL
+[ ] Tambahkan NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+[ ] Deploy sampai status Ready
+
+PENGUJIAN
+[ ] Daftar dan login
+[ ] Lima bucket tampil
+[ ] Folder awal tampil
+[ ] Upload file ke setiap bucket
+[ ] Cari file
+[ ] Download file
+[ ] Hapus file uji
